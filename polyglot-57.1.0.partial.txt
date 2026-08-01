@@ -1,0 +1,14 @@
+# Installable from this set, but NOT wholly inside the line.
+# Present only to keep the set resolvable; `plimsoll lint`
+# is what says which of their modules you may import.
+datetime
+foreign
+foreign-object
+js-date
+profunctor-lenses
+strings
+web-dom
+web-events
+web-file
+web-html
+web-storage
